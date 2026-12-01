@@ -9,7 +9,7 @@
 </h1>
 
 
-I'm a Second Year **Computer Science** student, graduating in **2027**.
+I'm a **Computer Science** student, graduating in **2027**.
 
 ## Skill Set
 
